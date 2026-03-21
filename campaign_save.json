@@ -1,0 +1,18 @@
+{
+  "battle_number": 2,
+  "saves": 1,
+  "commander_wounds": [
+    {
+      "name": "Captain",
+      "wounds": 4
+    },
+    {
+      "name": "Intercessor",
+      "wounds": 2
+    },
+    {
+      "name": "Dreadnought",
+      "wounds": 8
+    }
+  ]
+}
